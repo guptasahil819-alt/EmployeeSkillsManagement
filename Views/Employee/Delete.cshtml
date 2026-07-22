@@ -1,0 +1,31 @@
+@model EmployeeSkillsManagement.Models.Employee
+
+<h2>Delete Employee</h2>
+
+
+<p>
+Are you sure you want to delete:
+
+<b>
+@Model.FirstName @Model.LastName
+</b>
+
+</p>
+
+
+<form asp-action="DeleteConfirmed" method="post">
+
+<input type="hidden" asp-for="Id"/>
+
+
+<button class="btn btn-danger">
+Delete
+</button>
+
+
+<a asp-action="Index" class="btn btn-secondary">
+Cancel
+</a>
+
+
+</form>
